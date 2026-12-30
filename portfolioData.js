@@ -490,6 +490,39 @@ const PORTFOLIO_DATA = {
         "Scalable data processing pipeline",
         "Open-source repository"
       ]
+    },
+    {
+      id: "ai-avatar-interviewer",
+      number: "13",
+      title: "AI Avatar Interviewer",
+      tagline: "AI-powered interview practice with resume-based questions and avatar video sessions",
+      category: "Generative AI & Interview Automation",
+      status: "Completed & Open Source",
+      technologies: ["Python", "Streamlit", "Groq", "Beyond Presence", "SQLite", "PBKDF2", "PDF Processing"],
+      github: "https://github.com/chetankumar36/AI--Avatar-Interviewer",
+      demo: "https://github.com/chetankumar36/AI--Avatar-Interviewer",
+      summary: "A Streamlit-based AI interview practice application that creates resume-specific interview questions, supports text and avatar video interview modes, and generates detailed scorecards with answer feedback and missing-skill insights.",
+      problem: "Candidates often lack realistic, role-specific interview practice and receive limited structured feedback on resume gaps, answer quality, and relevant skill coverage.",
+      solution: "Built an interview application that extracts text from uploaded PDF resumes, uses Groq for question generation and scoring, and integrates Beyond Presence avatars for interactive video sessions. It also provides a secure local account system and a demo mode.",
+      architecture: [
+        { step: "Resume Upload & Login", desc: "Captures candidate details and extracts text from an uploaded text-based PDF resume" },
+        { step: "Groq Interview Generator", desc: "Creates role-specific interview questions from the candidate profile and target position" },
+        { step: "Text or Avatar Interview", desc: "Runs a text-based session or a Beyond Presence avatar interview with camera and microphone" },
+        { step: "Answer Scoring Engine", desc: "Generates scores, answer feedback, missing skills, and a suggested project" },
+        { step: "Local Session Management", desc: "Stores accounts securely in SQLite and keeps interview details only within the current session" }
+      ],
+      contributions: [
+        "Implemented resume-based question generation and interview scoring workflows",
+        "Integrated Beyond Presence avatar video interviews and available-minute checks",
+        "Built secure local account storage using salted PBKDF2 password hashes",
+        "Added text and video interview modes with demo access, scorecards, and feedback"
+      ],
+      highlights: [
+        "Resume-specific AI interview question generation",
+        "Interactive avatar and text interview modes",
+        "Structured scorecards with missing-skill analysis",
+        "Secure local accounts and private demo access"
+      ]
     }
   ],
 
