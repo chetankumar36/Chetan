@@ -114,8 +114,41 @@ const PORTFOLIO_DATA = {
 
   projects: [
     {
-      id: "smart-robo-nurse",
+      id: "ai-avatar-interviewer",
       number: "01",
+      title: "AI Avatar Interviewer",
+      tagline: "AI-powered interview practice with resume-based questions and avatar video sessions",
+      category: "Generative AI & Interview Automation",
+      status: "Completed & Open Source",
+      technologies: ["Python", "Streamlit", "Groq", "Beyond Presence", "SQLite", "PBKDF2", "PDF Processing"],
+      github: "https://github.com/chetankumar36/AI--Avatar-Interviewer",
+      demo: "https://github.com/chetankumar36/AI--Avatar-Interviewer",
+      summary: "A Streamlit-based AI interview practice application that creates resume-specific interview questions, supports text and avatar video interview modes, and generates detailed scorecards with answer feedback and missing-skill insights.",
+      problem: "Candidates often lack realistic, role-specific interview practice and receive limited structured feedback on resume gaps, answer quality, and relevant skill coverage.",
+      solution: "Built an interview application that extracts text from uploaded PDF resumes, uses Groq for question generation and scoring, and integrates Beyond Presence avatars for interactive video sessions. It also provides a secure local account system and a demo mode.",
+      architecture: [
+        { step: "Resume Upload & Login", desc: "Captures candidate details and extracts text from an uploaded text-based PDF resume" },
+        { step: "Groq Interview Generator", desc: "Creates role-specific interview questions from the candidate profile and target position" },
+        { step: "Text or Avatar Interview", desc: "Runs a text-based session or a Beyond Presence avatar interview with camera and microphone" },
+        { step: "Answer Scoring Engine", desc: "Generates scores, answer feedback, missing skills, and a suggested project" },
+        { step: "Local Session Management", desc: "Stores accounts securely in SQLite and keeps interview details only within the current session" }
+      ],
+      contributions: [
+        "Implemented resume-based question generation and interview scoring workflows",
+        "Integrated Beyond Presence avatar video interviews and available-minute checks",
+        "Built secure local account storage using salted PBKDF2 password hashes",
+        "Added text and video interview modes with demo access, scorecards, and feedback"
+      ],
+      highlights: [
+        "Resume-specific AI interview question generation",
+        "Interactive avatar and text interview modes",
+        "Structured scorecards with missing-skill analysis",
+        "Secure local accounts and private demo access"
+      ]
+    },
+    {
+      id: "smart-robo-nurse",
+      number: "02",
       title: "Smart Robo Nurse — Patient Monitoring & Medication Assistance",
       tagline: "Raspberry Pi-powered autonomous healthcare robotic assistant for clinical environments",
       category: "IoT & Intelligent Healthcare",
@@ -147,7 +180,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "videomind-ai",
-      number: "02",
+      number: "03",
       title: "VideoMind AI — Video & Meeting Intelligence Assistant",
       tagline: "Context-grounded RAG assistant converting long-form multimedia into actionable insights",
       category: "Generative AI & RAG",
@@ -181,7 +214,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "ai-email-assistant",
-      number: "03",
+      number: "04",
       title: "AI Email Assistant — n8n Workflow Automation",
       tagline: "Intelligent autonomous email triage and workflow orchestration system",
       category: "AI Automation & Backend",
@@ -213,7 +246,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "ai-assistive-wearable",
-      number: "04",
+      number: "05",
       title: "AI Assistive Wearable for Visually Impaired (AID1)",
       tagline: "Computer vision wearable prototype for real-time obstacle and object awareness",
       category: "Computer Vision & Edge AI",
@@ -245,7 +278,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "ai-skin-detection-chatbot",
-      number: "05",
+      number: "06",
       title: "AI Skin Detection & Health Chatbot",
       tagline: "Multimodal computer vision and conversational dermatology assistant",
       category: "Computer Vision & Medical AI",
@@ -276,7 +309,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "object-recognition-resnet50",
-      number: "06",
+      number: "07",
       title: "Object Recognition using ResNet50 (CIFAR-10)",
       tagline: "Deep Residual Learning architecture for multi-class visual recognition",
       category: "Deep Learning & Computer Vision",
@@ -307,7 +340,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "breast-cancer-classification",
-      number: "07",
+      number: "08",
       title: "Breast Cancer Diagnostic Classification System",
       tagline: "Predictive medical machine learning model for tumor malignancy detection",
       category: "Machine Learning & Healthcare AI",
@@ -338,7 +371,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "wine-quality-prediction",
-      number: "08",
+      number: "09",
       title: "Wine Quality Predictive Modeling System",
       tagline: "Multivariate regression and classification for physicochemical quality scoring",
       category: "Machine Learning & Analytics",
@@ -369,7 +402,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "rock-mine-prediction",
-      number: "09",
+      number: "10",
       title: "Rock vs Mine Underwater Sonar Prediction",
       tagline: "Supervised classification of underwater sonar signals across 60 spectral bands",
       category: "Machine Learning & Signal AI",
@@ -400,7 +433,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "retail-sales-prediction",
-      number: "10",
+      number: "11",
       title: "Retail Superstore Sales Analysis & Prediction",
       tagline: "Business intelligence, profit diagnostics & predictive revenue forecasting",
       category: "Data Science & Predictive Analytics",
@@ -431,7 +464,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "customer-purchase-behavior",
-      number: "11",
+      number: "12",
       title: "Customer Purchase Behavior & Segmentation Analysis",
       tagline: "Unsupervised clustering and RFM behavioral cohort modeling",
       category: "Data Analytics & Machine Learning",
@@ -462,7 +495,7 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "ai-product-intelligence",
-      number: "12",
+      number: "13",
       title: "AI Product Intelligence System",
       tagline: "Market intelligence, customer feedback extraction and product analytics",
       category: "AI & Data Analytics",
@@ -489,39 +522,6 @@ const PORTFOLIO_DATA = {
         "Automated feature strength & flaw identification",
         "Scalable data processing pipeline",
         "Open-source repository"
-      ]
-    },
-    {
-      id: "ai-avatar-interviewer",
-      number: "13",
-      title: "AI Avatar Interviewer",
-      tagline: "AI-powered interview practice with resume-based questions and avatar video sessions",
-      category: "Generative AI & Interview Automation",
-      status: "Completed & Open Source",
-      technologies: ["Python", "Streamlit", "Groq", "Beyond Presence", "SQLite", "PBKDF2", "PDF Processing"],
-      github: "https://github.com/chetankumar36/AI--Avatar-Interviewer",
-      demo: "https://github.com/chetankumar36/AI--Avatar-Interviewer",
-      summary: "A Streamlit-based AI interview practice application that creates resume-specific interview questions, supports text and avatar video interview modes, and generates detailed scorecards with answer feedback and missing-skill insights.",
-      problem: "Candidates often lack realistic, role-specific interview practice and receive limited structured feedback on resume gaps, answer quality, and relevant skill coverage.",
-      solution: "Built an interview application that extracts text from uploaded PDF resumes, uses Groq for question generation and scoring, and integrates Beyond Presence avatars for interactive video sessions. It also provides a secure local account system and a demo mode.",
-      architecture: [
-        { step: "Resume Upload & Login", desc: "Captures candidate details and extracts text from an uploaded text-based PDF resume" },
-        { step: "Groq Interview Generator", desc: "Creates role-specific interview questions from the candidate profile and target position" },
-        { step: "Text or Avatar Interview", desc: "Runs a text-based session or a Beyond Presence avatar interview with camera and microphone" },
-        { step: "Answer Scoring Engine", desc: "Generates scores, answer feedback, missing skills, and a suggested project" },
-        { step: "Local Session Management", desc: "Stores accounts securely in SQLite and keeps interview details only within the current session" }
-      ],
-      contributions: [
-        "Implemented resume-based question generation and interview scoring workflows",
-        "Integrated Beyond Presence avatar video interviews and available-minute checks",
-        "Built secure local account storage using salted PBKDF2 password hashes",
-        "Added text and video interview modes with demo access, scorecards, and feedback"
-      ],
-      highlights: [
-        "Resume-specific AI interview question generation",
-        "Interactive avatar and text interview modes",
-        "Structured scorecards with missing-skill analysis",
-        "Secure local accounts and private demo access"
       ]
     }
   ],
